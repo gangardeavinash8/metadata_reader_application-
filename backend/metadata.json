@@ -1,0 +1,635 @@
+[
+  {
+    "path": "s3://avinash-sv561",
+    "type": "bucket",
+    "size_bytes": 24167,
+    "owner": "ayush",
+    "last_modified": null,
+    "source": "aws_s3",
+    "tags": {
+      "owner": "ayush"
+    }
+  },
+  {
+    "path": "s3://avinash-sv561/test_metadata/.DS_Store",
+    "type": "file",
+    "size_bytes": 6148,
+    "owner": "90767089ff6db67248599b5a10c8d2f6b2f3bfae95d3201a5106bd10aca9b134",
+    "last_modified": "2026-02-13T19:19:16+00:00",
+    "source": "aws_s3",
+    "tags": {
+      "owner": "ayush"
+    }
+  },
+  {
+    "path": "s3://avinash-sv561/test_metadata/metadata_reader-0.3.0-py3-none-any.whl",
+    "type": "file",
+    "size_bytes": 14638,
+    "owner": "90767089ff6db67248599b5a10c8d2f6b2f3bfae95d3201a5106bd10aca9b134",
+    "last_modified": "2026-02-13T19:19:17+00:00",
+    "source": "aws_s3",
+    "tags": {
+      "owner": "ayush"
+    }
+  },
+  {
+    "path": "s3://avinash-sv561/test_metadata/test.py",
+    "type": "file",
+    "size_bytes": 3381,
+    "owner": "90767089ff6db67248599b5a10c8d2f6b2f3bfae95d3201a5106bd10aca9b134",
+    "last_modified": "2026-02-13T19:19:18+00:00",
+    "source": "aws_s3",
+    "tags": {
+      "owner": "ayush"
+    }
+  },
+  {
+    "path": "s3://ayush-590",
+    "type": "bucket",
+    "size_bytes": 0,
+    "owner": null,
+    "last_modified": null,
+    "source": "aws_s3",
+    "tags": {}
+  },
+  {
+    "path": "s3://demo-bucket-78423",
+    "type": "bucket",
+    "size_bytes": 21003,
+    "owner": "mayur",
+    "last_modified": null,
+    "source": "aws_s3",
+    "tags": {
+      "owner": "mayur"
+    }
+  },
+  {
+    "path": "s3://demo-bucket-78423/adf-pmatrx-prod-eastus_Pipeline runs (1).csv",
+    "type": "file",
+    "size_bytes": 21003,
+    "owner": "90767089ff6db67248599b5a10c8d2f6b2f3bfae95d3201a5106bd10aca9b134",
+    "last_modified": "2026-02-13T19:18:04+00:00",
+    "source": "aws_s3",
+    "tags": {
+      "owner": "mayur"
+    }
+  },
+  {
+    "path": "s3://testbucketdemo12340987",
+    "type": "bucket",
+    "size_bytes": 9,
+    "owner": "rohit sharama ",
+    "last_modified": null,
+    "source": "aws_s3",
+    "tags": {
+      "owner": "rohit sharama "
+    }
+  },
+  {
+    "path": "s3://testbucketdemo12340987/test_s3_file.txt",
+    "type": "file",
+    "size_bytes": 9,
+    "owner": "90767089ff6db67248599b5a10c8d2f6b2f3bfae95d3201a5106bd10aca9b134",
+    "last_modified": "2026-02-03T12:41:24+00:00",
+    "source": "aws_s3",
+    "tags": {
+      "owner": "rohit sharama "
+    }
+  },
+  {
+    "path": "s3://yatin-tas3459",
+    "type": "bucket",
+    "size_bytes": 438448,
+    "owner": "yatin jadhav",
+    "last_modified": null,
+    "source": "aws_s3",
+    "tags": {
+      "owner": "yatin jadhav"
+    }
+  },
+  {
+    "path": "s3://yatin-tas3459/Rutuja_Meher Resume  (1).pdf",
+    "type": "file",
+    "size_bytes": 438448,
+    "owner": "90767089ff6db67248599b5a10c8d2f6b2f3bfae95d3201a5106bd10aca9b134",
+    "last_modified": "2026-02-18T09:13:07+00:00",
+    "source": "aws_s3",
+    "tags": {
+      "owner": "yatin jadhav"
+    }
+  },
+  {
+    "path": "azure://demoaccount9876",
+    "type": "storage_account",
+    "size_bytes": 0,
+    "owner": null,
+    "last_modified": null,
+    "source": "azure_blob",
+    "tags": {}
+  },
+  {
+    "path": "azure://test4321234",
+    "type": "storage_account",
+    "size_bytes": 18019,
+    "owner": "mayur ",
+    "last_modified": null,
+    "source": "azure_blob",
+    "tags": {
+      "owner ": "mayur "
+    }
+  },
+  {
+    "path": "azure://test4321234/basedirectory",
+    "type": "container",
+    "size_bytes": 18019,
+    "owner": "mayur ",
+    "last_modified": null,
+    "source": "azure_blob",
+    "tags": {
+      "owner ": "mayur "
+    }
+  },
+  {
+    "path": "azure://test4321234/basedirectory/Dir1/",
+    "type": "directory",
+    "size_bytes": 18019,
+    "owner": "$superuser",
+    "last_modified": "2026-02-13T20:11:31+00:00",
+    "source": "azure_blob",
+    "tags": {}
+  },
+  {
+    "path": "azure://testmetadata123",
+    "type": "storage_account",
+    "size_bytes": 1217255,
+    "owner": "rohit",
+    "last_modified": null,
+    "source": "azure_blob",
+    "tags": {
+      "owner": "rohit"
+    }
+  },
+  {
+    "path": "azure://testmetadata123/demodata",
+    "type": "container",
+    "size_bytes": 1217255,
+    "owner": "rohit",
+    "last_modified": null,
+    "source": "azure_blob",
+    "tags": {
+      "owner": "rohit"
+    }
+  },
+  {
+    "path": "azure://testmetadata123/demodata/Yatin Jadhav.docx",
+    "type": "file",
+    "size_bytes": 1217255,
+    "owner": "$superuser",
+    "last_modified": "2026-02-01T08:54:25+00:00",
+    "source": "azure_blob",
+    "tags": {}
+  },
+  {
+    "path": "azure://yatinstorageaccount1234",
+    "type": "storage_account",
+    "size_bytes": 0,
+    "owner": "yatin ",
+    "last_modified": null,
+    "source": "azure_blob",
+    "tags": {
+      "owner ": "yatin "
+    }
+  },
+  {
+    "path": "sharepoint://avi4050.sharepoint.com,c3d675eb-b89e-4cfb-8a07-f57bfe1f429e,3dafabf2-eec5-4ae6-9df7-6d66c5c94b26",
+    "type": "site",
+    "size_bytes": 0,
+    "owner": null,
+    "last_modified": null,
+    "source": "sharepoint",
+    "tags": {}
+  },
+  {
+    "path": "sharepoint://avi4050.sharepoint.com,c3d675eb-b89e-4cfb-8a07-f57bfe1f429e,3dafabf2-eec5-4ae6-9df7-6d66c5c94b26/b!63XWw564-0yKB_V7_h9CnvKrrz3F7uZKnfdtZsXJSyb_fUSkt5V4SocedAyWiwcw/test_doc",
+    "type": "directory",
+    "size_bytes": 0,
+    "owner": "avinash gangarde",
+    "last_modified": "2026-02-07T18:53:50+00:00",
+    "source": "sharepoint",
+    "tags": {}
+  },
+  {
+    "path": "sharepoint://avi4050.sharepoint.com,c3d675eb-b89e-4cfb-8a07-f57bfe1f429e,3dafabf2-eec5-4ae6-9df7-6d66c5c94b26/b!63XWw564-0yKB_V7_h9CnvKrrz3F7uZKnfdtZsXJSyb_fUSkt5V4SocedAyWiwcw/Lokesh resume.pdf",
+    "type": "file",
+    "size_bytes": 36745,
+    "owner": "avinash gangarde",
+    "last_modified": "2026-02-15T20:53:25+00:00",
+    "source": "sharepoint",
+    "tags": {}
+  },
+  {
+    "path": "sharepoint://avi4050.sharepoint.com,c3d675eb-b89e-4cfb-8a07-f57bfe1f429e,3dafabf2-eec5-4ae6-9df7-6d66c5c94b26/b!63XWw564-0yKB_V7_h9CnvKrrz3F7uZKnfdtZsXJSyb_fUSkt5V4SocedAyWiwcw/marksheet_1-8.pdf",
+    "type": "file",
+    "size_bytes": 1187414,
+    "owner": "avinash gangarde",
+    "last_modified": "2026-02-07T19:51:41+00:00",
+    "source": "sharepoint",
+    "tags": {}
+  },
+  {
+    "path": "sharepoint://avi4050.sharepoint.com,c3d675eb-b89e-4cfb-8a07-f57bfe1f429e,3dafabf2-eec5-4ae6-9df7-6d66c5c94b26/b!63XWw564-0yKB_V7_h9CnvKrrz3F7uZKnfdtZsXJSyb_fUSkt5V4SocedAyWiwcw/raw_sales_data.csv",
+    "type": "file",
+    "size_bytes": 253,
+    "owner": "avinash gangarde",
+    "last_modified": "2026-02-18T09:06:57+00:00",
+    "source": "sharepoint",
+    "tags": {}
+  },
+  {
+    "path": "sharepoint://avi4050.sharepoint.com,c3d675eb-b89e-4cfb-8a07-f57bfe1f429e,3dafabf2-eec5-4ae6-9df7-6d66c5c94b26/b!63XWw564-0yKB_V7_h9CnvKrrz3F7uZKnfdtZsXJSyb_fUSkt5V4SocedAyWiwcw/Yatin Jadhav.docx",
+    "type": "file",
+    "size_bytes": 1224262,
+    "owner": "avinash gangarde",
+    "last_modified": "2026-02-07T18:54:21+00:00",
+    "source": "sharepoint",
+    "tags": {}
+  },
+  {
+    "path": "sharepoint://avi4050.sharepoint.com,9032ed0e-0c69-47db-a368-77d5d51d815e,3dafabf2-eec5-4ae6-9df7-6d66c5c94b26",
+    "type": "site",
+    "size_bytes": 0,
+    "owner": null,
+    "last_modified": null,
+    "source": "sharepoint",
+    "tags": {}
+  },
+  {
+    "path": "sharepoint://avi4050.sharepoint.com,3d3b3b8c-9f3f-452d-a519-ece1b58afb48,af7522cb-cf01-4b99-885d-d04c15adf095",
+    "type": "site",
+    "size_bytes": 0,
+    "owner": null,
+    "last_modified": null,
+    "source": "sharepoint",
+    "tags": {}
+  },
+  {
+    "path": "sharepoint://avi4050.sharepoint.com,473e8df6-e923-48c7-81fa-857ce53a79db,2cb77e39-a09d-4f12-b0c3-78b0eac2cb6b",
+    "type": "site",
+    "size_bytes": 0,
+    "owner": null,
+    "last_modified": null,
+    "source": "sharepoint",
+    "tags": {}
+  },
+  {
+    "path": "databricks://fetch_metadata_catalog",
+    "type": "databricks_catalog",
+    "size_bytes": 0,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://fetch_metadata_catalog/default",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://fetch_metadata_catalog/information_schema",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "System user",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://fetch_metadata_catalog/metadata",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "/Volumes/fetch_metadata_catalog/metadata/my_volume",
+    "type": "databricks_volume_resource",
+    "size_bytes": 0,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://fetch_databricks_metadata",
+    "type": "databricks_catalog",
+    "size_bytes": 0,
+    "owner": "_workspace_admins_fetch_databricks_metadata_7405606878312320",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://fetch_databricks_metadata/default",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "_workspace_admins_fetch_databricks_metadata_7405606878312320",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "/Volumes/fetch_databricks_metadata/default/default_vol_1",
+    "type": "databricks_volume_resource",
+    "size_bytes": 48160,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "/Volumes/fetch_databricks_metadata/default/default_vol_1/demo_dir/",
+    "type": "directory",
+    "size_bytes": 36745,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "/Volumes/fetch_databricks_metadata/default/default_vol_1/demo_dir/Lokesh resume.pdf",
+    "type": "file",
+    "size_bytes": 36745,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": "2026-02-18T14:35:54",
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "/Volumes/fetch_databricks_metadata/default/default_vol_1/metadata_reader-0.1.0-py3-none-any (3).whl",
+    "type": "file",
+    "size_bytes": 11415,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": "2026-02-18T14:35:07",
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "/Volumes/fetch_databricks_metadata/default/raw_volume",
+    "type": "databricks_volume_resource",
+    "size_bytes": 253,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "/Volumes/fetch_databricks_metadata/default/raw_volume/raw_sales_data.csv",
+    "type": "file",
+    "size_bytes": 253,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": "2026-02-11T23:42:47",
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "/Volumes/fetch_databricks_metadata/default/test_vol",
+    "type": "databricks_volume_resource",
+    "size_bytes": 0,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://fetch_databricks_metadata/information_schema",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "System user",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://fetch_databricks_metadata/sales_data",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "/Volumes/fetch_databricks_metadata/sales_data/test_volume2",
+    "type": "databricks_volume_resource",
+    "size_bytes": 94654,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "/Volumes/fetch_databricks_metadata/sales_data/test_volume2/Yatin Jadhav.pdf",
+    "type": "file",
+    "size_bytes": 83239,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": "2026-02-17T11:48:09",
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "/Volumes/fetch_databricks_metadata/sales_data/test_volume2/demo_dir/",
+    "type": "directory",
+    "size_bytes": 11415,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "/Volumes/fetch_databricks_metadata/sales_data/test_volume2/demo_dir/metadata_reader-0.1.0-py3-none-any (2).whl",
+    "type": "file",
+    "size_bytes": 11415,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": "2026-02-17T11:49:10",
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "/Volumes/fetch_databricks_metadata/sales_data/test_volume3",
+    "type": "databricks_volume_resource",
+    "size_bytes": 36745,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "/Volumes/fetch_databricks_metadata/sales_data/test_volume3/Lokesh resume.pdf",
+    "type": "file",
+    "size_bytes": 36745,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": "2026-02-17T13:22:51",
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "/Volumes/fetch_databricks_metadata/sales_data/test_volume4",
+    "type": "databricks_volume_resource",
+    "size_bytes": 0,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://system",
+    "type": "databricks_catalog",
+    "size_bytes": 0,
+    "owner": "System user",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://system/ai",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "System user",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://system/information_schema",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "System user",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://samples",
+    "type": "databricks_catalog",
+    "size_bytes": 0,
+    "owner": "System user",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://samples/accuweather",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "System user",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://samples/bakehouse",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "System user",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://samples/healthverity",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "System user",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://samples/information_schema",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "System user",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://samples/nyctaxi",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "System user",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://samples/tpcds_sf1",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "System user",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://samples/tpcds_sf1000",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "System user",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://samples/tpch",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "System user",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://samples/wanderbricks",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "System user",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://metadata",
+    "type": "databricks_catalog",
+    "size_bytes": 0,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://metadata/default",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "avinashgangarde@avi4050.onmicrosoft.com",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  },
+  {
+    "path": "databricks://metadata/information_schema",
+    "type": "databricks_schema",
+    "size_bytes": 0,
+    "owner": "System user",
+    "last_modified": null,
+    "source": "databricks_volume",
+    "tags": {}
+  }
+]
